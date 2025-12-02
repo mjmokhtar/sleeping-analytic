@@ -1,0 +1,14 @@
+# Drowsiness Detection System - Requirements
+
+# Core Dependencies
+ultralytics
+opencv-python
+numpy
+pygame
+
+# Optional but recommended
+pillow
+matplotlib
+tqdm
+ipython
+
